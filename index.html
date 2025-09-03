@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <title>I MISS YOU JEJE</title>
+  <meta charset="UTF-8">
+  <title>Malam Sepi</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #000011;
+      overflow: hidden;
+      font-family: 'Segoe UI', sans-serif;
+      color: white;
+    }
+
+    .star {
+      position: absolute;
+      width: 2px;
+      height: 2px;
+      background: white;
+      border-radius: 50%;
+      animation: twinkle 2s infinite ease-in-out;
+    }
+
+    @keyframes twinkle {
+
+      0%,
+      100% {
+        opacity: 0.2;
+      }
+
+      50% {
+        opacity: 1;
+      }
+    }
+
+    .moon {
+      position: absolute;
+      top: 60px;
+      right: 80px;
+      width: 80px;
+      height: 80px;
+      background: #f5f3ce;
+      border-radius: 50%;
+      box-shadow: -20px 0 0 0 #000011;
+      /* sabit */
+    }
+
+    .text-box {
+      position: absolute;
+      bottom: 100px;
+      left: 50%;
+      transform: translateX(-50%);
+      background-color: rgba(0, 0, 0, 0.6);
+      padding: 20px;
+      border-radius: 12px;
+      max-width: 90%;
+      font-size: 1.2em;
+      line-height: 1.6;
+      text-align: center;
+      box-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+    }
+
+    .text-box::after {
+      content: "🥺";
+      font-size: 1.5em;
+      display: block;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="moon"></div>
+
+  <script>
+    // Bintang kelap-kelip
+    for (let i = 0; i < 150; i++) {
+      let star = document.createElement('div');
+      star.className = 'star';
+      star.style.top = Math.random() * window.innerHeight + 'px';
+      star.style.left = Math.random() * window.innerWidth + 'px';
+      star.style.animationDuration = (Math.random() * 3 + 2) + 's';
+      document.body.appendChild(star);
+    }
+  </script>
+
+  <div class="text-box">
+    Setiap Hari DiTinggal Tidur Mulu,<br>
+    Aku Kesepian Kalo Gaada Jeje<br>
+    Di Malam Yang Sunyi Dan Hening Ini
+  </div>
+</body>
+
+</html>
